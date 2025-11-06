@@ -1,0 +1,39 @@
+*{
+    margin: 0;
+    scroll-behavior: smooth;
+}
+nav{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+height: 50px;
+width: 100%;
+background-color: black;
+color: white;
+}
+header{
+    position: sticky;
+    top: 0px;
+}
+li{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+#contents{
+    display: flex;
+    justify-content: space-around;
+    width: 40%;
+}
+#arrow{
+    height: 30px;
+    width: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    right: 700px;
+    bottom: 50px;
+    background-color: aqua;
+}

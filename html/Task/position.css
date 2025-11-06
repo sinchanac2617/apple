@@ -1,0 +1,67 @@
+h1{
+    text-align: center;
+}
+#positions{
+    height: 600px;
+    width: 90%;
+    background-color: goldenrod;
+    margin-left: 100px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+#relative{
+    height: 150px;
+    width: 150px;
+    background-color: black;
+    position: relative;
+    top:200px ;
+   
+}
+#absolutee{
+    height: 150px;
+    width: 150px;
+    background-color: rgb(230, 11, 11);
+    position: absolute;
+    top:200px ;
+}
+
+
+/* absol postn targests nearest element which has position if none has position it depends on html doc */
+
+
+/* #static{
+    height: 150px;
+    width: 150px;
+    background-color: rgb(185, 224, 12);
+    position: static;
+    top: ;
+} */
+
+
+
+/* every element default position is static */
+
+
+
+
+#fixed{
+    height: 150px;
+    width: 150px;
+    background-color: rgb(122, 9, 53);
+    position: fixed;
+    top:450px ;
+    right: 100px;
+}
+/* fixed for entire webpage */
+#sticky{
+    height: 150px;
+    width: 150px;
+    background-color: rgb(9, 180, 80);
+    position: sticky;
+    top: 0px;
+}
+/* sticky is fixed until its parent is there when parent gone along with it even this disappears */
+h2{
+    color: blueviolet;
+}

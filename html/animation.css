@@ -1,0 +1,60 @@
+*{
+    margin: 0px;
+}
+body{
+    background-color: black;
+}
+div{
+    height: 400px;
+    width: 400px;
+    background-image: url("https://animadworld.wordpress.com/wp-content/uploads/2017/10/chhota-bheem-png.png?w=1200");
+background-repeat: no-repeat;
+background-size: 400px 400px;
+position: absolute;
+left: 600px;
+top: 100px;
+animation-name: dholakpur;
+animation-duration: 2s;
+animation-timing-function: linear;
+animation-delay: 0s;
+animation-iteration-count: infinite;
+/* animation-direction: reverse;
+animation: alternateis used to start from where it ends; */
+animation-direction: normal;
+/* animation :running is used to pause and run; */
+/* animation-play-state: running; */
+
+}
+@keyframes dholakpur{
+    0%{
+        background-image: url("https://animadworld.wordpress.com/wp-content/uploads/2017/10/chhota-bheem-png.png?w=1200");
+
+position: relative;        left: 0;
+top: 0;
+    }
+25%{
+    background-image:url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKJJCofdejplblOSK0gcyfvODogqBT5zLDJQ&s");
+
+position: relative;
+left: 200px;
+top: 0;}
+50%{
+    background-image:url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRI6YLXsPnq6ua_7aDq8QRTIHlWXT3Vabuh2w&s");
+    border-radius: 50%;
+    border-radius: 50%;
+    position: relative;
+    left: 200px;
+  }
+75%{
+    background-image:url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrVVvP7-75gZTNnzu5tfS-xR7a4KC8HDtiaA&s");
+    position: relative;
+    left: 0px;
+    top: 300px;
+}
+100%{
+    background-image:url("https://www.greengold.tv/assets/Character/CB/Kalia.jpg");
+    position: relative;
+    left: 0;
+    top: 0;
+}
+}

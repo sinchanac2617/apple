@@ -1,0 +1,34 @@
+h1{
+    text-align: center;
+
+}
+body{
+    background-color: rgb(84, 207, 84);
+}
+div{
+    color: brown;
+}
+/* # symbol is used to call id selector */
+#demo{
+    color: aqua;
+    background-color: black;
+    height: 200px;
+    width: 300px;
+}
+.dish{
+    background-color: aqua;
+    color: aliceblue;
+    height: 100px;
+    width: 100px;
+}
+nav{
+    color: blueviolet;
+    background-color: yellow;
+    font-size: 50px;
+}
+/* grouping */
+header,aside{
+    color: brown;
+    background-color: black;
+    font-size: 30px;
+}

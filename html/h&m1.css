@@ -1,0 +1,64 @@
+body{
+    background-color: rgb(241, 231, 231);
+    background-attachment: fixed;
+    color: red;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+aside{
+    
+    height: 500px;
+    width: 100%;
+    background-image: url("https://www2.hm.com/content/dam/h-m-magazine-2022/october_2022/9626/9626-2.jpg"),
+    url("https://i.wp.pictureclub.co/2022/09/220831-hm-2763-1349x900.jpg");
+    background-size:50vw,100vh ;
+    background-repeat: no-repeat,no-repeat;
+    background-position:40px 20px,800px 20px ;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+section{
+    height: 500px;
+    width: 100%;
+    background-image: url("https://www2.hm.com/content/dam/h-m-magazine-2022/october_2022/9626/9626-1.jpg");
+    background-size:100vw,100vh ;
+    background-repeat: no-repeat;
+    background-position:45px 10px ;
+    display:ruby-text-container;
+    justify-content: space-around ;
+    align-items: center;
+    
+}
+main{
+    height: 500px;
+    width: 100%;
+    background-image: url("https://image.hm.com/ffc/share/assets/2024/2040/2040-JOY-0.75-Panthera-Top%20Image%202.png?imwidth=1536"),
+    url("https://image.hm.com/ffc/share/assets/2024/2040/2040-JOY-0.67-Panthera-14.png?imwidth=1536"),
+    url("https://assets.vogue.in/photos/66b31d01848903d6b9c2cb03/2:3/w_2560%2Cc_limit/2040-PR-Portrait-A4-RGB-300ppi_08.jpg")
+    ;
+    
+    
+    background-size:30vw,50vh ;
+    background-repeat: no-repeat,no-repeat,no-repeat;
+    background-position:45px 20px,650px 20px,1100px 20px ;
+    display:ruby-text-container;
+    justify-content: space-around ;
+    align-items: center;
+}
+footer{
+    height: 500px;
+    width: 100%;
+    background-image: url("https://media.glamour.com/photos/57a889e4829583e04a823278/master/pass/katy-syme-hm.jpeg"),
+    url("https://fashionmagazine.mblycdn.com/fm/resized/2013/03/w1200/HM-The-New-Icon.jpg");
+    background-size:50vw,100vh ;
+    background-repeat: no-repeat,no-repeat;
+    background-position:40px 20px,800px 20px ;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}

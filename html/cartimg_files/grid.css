@@ -1,0 +1,51 @@
+#grid-container{
+    height: 900px;
+    width: 80%;
+    background-color: black;
+    display: grid;
+    /* grid-container */
+    grid-template-columns: 25% 25% 25% 25%;
+    grid-template-rows: 200px 200px 200px 200px;
+    column-gap: 20px;
+    row-gap: 10px;
+    gap: 10px 20px;
+}
+body{
+    background-color: lightgoldenrodyellow;
+}
+h1{
+    text-align: center;
+}
+#parent{
+    height: 600px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.items{
+    background-color: lightgoldenrodyellow;
+    border:1px solid black;
+}
+#grid-items1{
+    grid-column-start: 1;
+    grid-column-end: 2;
+    grid-row-start: 2;
+    grid-row-end: 4;
+    background-image: url("https://images.unsplash.com/photo-1494790108377-be9c29b29330?fm=jpg&q=60&w=3000&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8cHJvZmlsZSUyMGltYWdlfGVufDB8fDB8fHww");
+    background-repeat: no-repeat;
+    background-size: 400px 500px;
+}
+#grid-items4{
+    grid-column-start: 2;
+    grid-column-end: 5;
+    grid-row-start: 2;
+    grid-row-end: 4;
+}
+#grid-items3{
+    grid-column-start: 1;
+    grid-column-end: 5;
+    grid-row-start: 4;
+    grid-row-end: 5;
+}

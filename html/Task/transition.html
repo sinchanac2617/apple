@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1{
+    text-align: center;
+    text-decoration: 4px solid black underline;
+    text-shadow: 5px 5px 5px grey;
+    text-transform:capitalize;
+    color: white;
+}
+#transition{
+    /* transform: rotate(30deg); */
+    height: 500px;
+    width: 500px;
+    background-color: gold;
+    position: absolute;
+    left: 500px;
+    top: 100px;
+    border-radius: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* transition-property:background-color;
+    transition-duration: 4s;
+    transition-timing-function: linear;
+    transition-delay: 3s; */
+
+    /* transition:background-color 10s linear 1s,width is linear 1s,height 5s linear ; */
+
+transition: all 4s linear 1s;
+}
+body{
+    background-color: rgb(7, 7, 7);
+}
+#transition:hover{
+    /* background-color: hotpink;
+    width: 600px;
+    height: 200px; */
+transform: rotate(180deg);
+transform: translateX(100px);
+transform: translateY(100px);
+transform: translate(-100px,100px); 
+transform: skewX(150deg);
+transform: skewY(150deg);
+transform: skew(150deg); 
+transform: rotate(360deg) translateX(500px) skewX(10deg);
+transform: scaleX(0.5);
+transform: scaleY(0.5);
+transform: scale(2,0.5);
+}
+
+
+    </style>
+</head>
+<body>
+    <h1>Transition in CSS</h1><div id="transition">Pizza Hut</div>
+</body>
+</html>

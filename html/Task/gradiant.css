@@ -1,0 +1,88 @@
+body{
+    background-color: rgb(252, 249, 249);
+}
+
+
+#linear-gradiant{
+    height: 400px;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+#linear1{
+    height: 300px;
+    width: 300px;
+    background-color: black;
+    background-image: linear-gradient(to right, red 0%,red 50%, yellow 50%, yellow 100%);  
+}
+#linear2{
+    height: 300px;
+    width: 300px;
+    background-color: black;
+    background-image:linear-gradient(to right, red 0%,red 50%, yellow 50%, yellow 100%);  
+ 
+}
+#linear3{
+    height: 300px;
+    width: 300px;
+    background-color: black;
+    background-image:linear-gradient(to right, red 0%,red 50%, yellow 50%, yellow 100%);  
+} 
+
+#linear4{
+    height: 300px;
+    width: 300px;
+    background-color: black;
+    background-image:linear-gradient(to right, red 0%,red 50%, yellow 50%, yellow 100%);  
+
+}
+h1{
+    text-align: center;
+}
+
+#radial-content{
+    height: 400px;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    justify-content: space-around;
+    align-items:center;
+}
+#radial1{
+    height: 300px;
+    width: 300px;
+    background-color: black;
+    background-color: aqua;
+    background-image: radial-gradient(yellow,aqua);
+}
+
+#radial2{
+    height: 300px;
+    width: 300px;
+    background-color: aqua;
+    background-image: repeating-radial-gradient( yellow 0%, yellow 10%,aqua 10% ,aqua 20%);
+}
+
+#conic-gradiant{
+
+    height: 400px;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+#conic1{
+    height: 300px;
+    width: 300px;
+    background-color: brown;
+    background-image: conic-gradient(yellow,aqua,black,blue);
+}
+#conic2{
+    height: 300px;
+    width: 300px;
+    background-color: yellow;
+    background-image: repeating-conic-gradient(aqua 0%,aqua 1%,black 1%,black 2%);
+}

@@ -1,0 +1,64 @@
+#container{
+    height: 600px;
+    width: 70vw;
+    background-color: aqua;
+    margin: 50px auto;
+    display: grid;
+    column-gap: 10px;
+    row-gap: 10px;
+    grid-template-areas: "hdr hdr hdr   hdr"
+                         "hdr1 hdr1 hdr1 hdr1"
+                         "sct sct1 sct2 sct3"
+                         "art  art  art  asd"
+                         "ftr  ftr  ftr  ftr";
+}
+.items{
+    background-color: black;
+    color: white;
+    border: 1px solid aqua;
+}
+body{
+    background-color: goldenrod;
+}
+#items1{
+    grid-area: hdr;
+}
+#items2{
+    grid-area: hdr1;
+}
+#items5{
+    grid-area: sct;
+}
+#items3{
+    grid-area:sct1;
+}
+#items4{
+    grid-area: sct2;
+}
+#items6{
+    grid-area: sct3;
+}
+#items7{
+    grid-area: art;
+    display: grid;
+    grid-template-areas: "hrd hrd1 hrd1";
+    column-gap: 10px;
+}
+#items10{
+    grid-area: hrd;
+    background-color: yellow;
+
+}
+#items11{
+    grid-area: hrd1;
+    background-color: hotpink;
+
+}
+#items8{
+    grid-area: asd;
+
+}
+#items9{
+    grid-area: ftr;
+
+}

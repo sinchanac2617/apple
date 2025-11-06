@@ -1,0 +1,198 @@
+*{
+    margin: 0;
+}
+body{
+    background-color: white;
+}
+#main{
+    position: relative;
+    left: 10px;
+top: 0px;
+display: flex;
+justify-content:space-around;
+
+/* height: 400px;
+    width: 1400px;
+    background-image: url("https://media.istockphoto.com/id/184103864/photo/clouds-on-sky.jpg?s=612x612&w=0&k=20&c=3JGI13B8xwZIObLtl8IN1VFtPErHv2pKiWV0tTuemsI=");
+background-repeat: no-repeat;
+background-size: 400px 400px;
+position: absolute;
+left: 600px;
+top: 100px;
+width: 2500px;
+animation-name: wave;
+animation-duration: 2s;
+animation-timing-function: linear;
+animation-delay: 0s;
+animation-iteration-count: infinite;
+/* animation-direction: reverse;
+animation: alternateis used to start from where it ends; */
+/* animation-direction: normal; */ 
+/* animation :running is used to pause and run; */
+/* animation-play-state: running; */
+
+
+
+}
+ #e1{
+    position: absolute;
+    top: 0px;
+    left: 60px;
+    animation-name: wave;
+animation-duration: 2s;
+animation-timing-function: linear;
+animation-delay: 0s;
+animation-iteration-count: infinite;
+animation-direction:alternate;}
+@keyframes wave{
+    0%{
+        background-image: url("cld1.jpg");background-image:url("cld1.jpg");background-image:url("cld1.jpg");background-image:url("cld1.jpg");
+
+position: relative;        left: 0;
+top: 0;
+    }
+
+50%{ 
+    position: relative;
+   right: 500px;
+  }
+
+100%{
+   
+    position: relative;
+    left: 500px;
+    top: 0;
+}
+}
+ #e2{
+    position: absolute;
+    top: 330px;
+    left: 60px;
+    
+}
+ #f1{
+    position: absolute;
+    top: 460px;
+    left: 780px;
+    
+}
+#f2{
+   
+    position: relative;
+    top: 620px;
+    left: 1080px;
+    animation-name: wave1;
+animation-duration: 2s;
+animation-timing-function: linear;
+animation-delay: 0s;
+animation-iteration-count: infinite;
+animation-direction:alternate;
+ ;}
+@keyframes wave1{
+    0%{
+       
+
+position: relative;       
+left: 1px;
+top: 0;
+    }
+
+50%{ 
+
+    position: relative;
+
+
+  }
+
+100%{
+ 
+    position: relative;
+   
+    top: 0;
+}
+    
+
+}
+#f3{
+    /* background-image: url("boat1.jpg");
+background-repeat: no-repeat;
+background-size: 270px 250px; */
+
+    position: absolute;
+    top: 820px;
+    left: 50px;
+    
+    /* animation-name:wave;
+animation-duration: 2s;
+animation-timing-function: linear;
+animation-delay: 0s;
+animation-iteration-count: infinite; */
+
+}
+/* #f4{
+    position: absolute;
+    top: 2900px;
+    left: 1080px;
+    animation-name: wave2;
+animation-duration: 2s;
+animation-timing-function: linear;
+animation-delay: 0s;
+animation-iteration-count: infinite;
+animation-direction:normal;
+ ;}
+@keyframes wave2{
+    0%{
+position: relative;       
+left: 10px;
+top: 2000px;
+bottom: 70px;
+
+    }
+    50%{
+        position: relative;       
+        bottom: 2000px;
+        
+            }
+100%{
+ 
+    position: relative;
+    bottom: 70px;
+    top: 2000px;
+}
+} */
+#f4{
+    position: relative;
+     
+    top: 620px;
+    left: 1080px;
+    animation-name: wave1;
+animation-duration: 2s;
+animation-timing-function: linear;
+animation-delay: 0s;
+animation-iteration-count: infinite;
+animation-direction:alternate;
+ ;}
+@keyframes wave1{
+    0%{
+       
+
+position: relative;       
+left: 1px;
+top: 0;
+    }
+
+50%{ 
+
+    position: relative;
+
+
+  }
+
+100%{
+ 
+    position: relative;
+   
+    top:20px;
+}
+    
+}

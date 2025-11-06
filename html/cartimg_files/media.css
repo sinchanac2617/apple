@@ -1,0 +1,119 @@
+body{
+    background-color: khaki;
+}
+/* small mobile device */
+@media screen and (min-width:320px) and (max-width:480px) {
+
+    body{
+        background-color: brown;
+    }
+    p{
+        color: white;
+        text-align: justify;
+        line-height: 30px;
+        font-size: 20px;
+        position: relative;
+        left: 50px;
+       
+    }
+}
+/* large mobile device */
+/* @media screen and (min-width:481px) and (max-width:600px) */
+@media screen and (481px<=width<=600px){
+    body{
+        background-color: rgb(14, 224, 24);
+    }
+    p{
+        color: white;
+        text-align: justify;
+        line-height: 30px;
+        font-size: 20px;
+        position: relative;
+        left: 50px;
+        width: 80%;
+       
+    }
+}
+/* small tablet device */
+@media screen and (min-width:600px) and (max-width:768px) {
+
+    body{
+        background-color: rgb(192, 223, 15);
+    }
+    p{
+        color: white;
+        text-align: justify;
+        line-height: 30px;
+        font-size: 20px;
+        position: relative;
+        left: 50px;
+        line-height: 20px;
+       
+    }
+}
+/* large tablet device */
+@media screen and (min-width:769px) and (max-width:1024px) {
+
+    body{
+        background-color: rgb(10, 92, 160);
+    }
+    p{
+        color: white;
+        text-align: justify;
+        line-height: 30px;
+        width: 60%;
+        font-size: 20px;
+        position: relative;
+        left: 150px;
+       line-height: 20px;
+    }
+}
+/* small desktop device */
+@media screen and (min-width:1025px) and (max-width:1280px) {
+
+    body{
+        background-color: rgb(233, 9, 9);
+    }
+    p{
+        color: white;
+        text-align: justify;
+        line-height: 30px;
+        font-size: 20px;
+        position: relative;
+        left: 150px;
+        width: 80%;
+       
+    }
+}
+/* large desktop devices */
+@media screen and (min-width:1281px) and (max-width:1440px) {
+
+    body{
+        background-color: rgb(247, 15, 104);
+    }
+    p{
+        color: white;
+        text-align: justify;
+        line-height: 30px;
+        font-size: 20px;
+        position: relative;
+        left: 150px;
+        width: 80%;
+    }
+}
+
+@media screen and (min-width:1441px)  {
+
+    body{
+        background-color: rgb(248, 244, 13);
+    }
+    p{
+        color: white;
+        text-align: justify;
+        line-height: 30px;
+        font-size: 20px;
+        position: relative;
+        left: 50px;
+       
+    }
+}

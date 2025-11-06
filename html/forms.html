@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <center>
+    <h1>create forms in html</h1>
+    <form action="" method="get">
+        <fieldset>
+            <legend>enter the details:-</legend>
+            <table>
+                <tr>
+                    <td>
+                        <label for="">profile</label>
+                    </td>
+                    <td>
+                        <input type="image" src="https://img.freepik.com/premium-vector/avatar-profile-icon-flat-style-male-user-profile-vector-illustration-isolated-background-man-profile-sign-business-concept_157943-38764.jpg?semt=ais_hybrid" height="50pxs" width="50pxs" style="border-radius: 50%;">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="file">upload an file</label>
+                    </td>
+                    <td>
+                        <input type="file" id="file" name="filename" required>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="">adress</label>
+                    </td>
+                    <td>
+                        <textarea name="" id=""></textarea>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="">username</label>
+                    </td>
+                <td>
+                    <input type="text" placeholder="enter the username" required name="username" autofocus value="vishnu" readonly>
+                </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="">color</label>
+                    </td>
+                    <td>
+                        <input type="color">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="">choose the range</label>
+                    </td>
+                    <td>
+                        <input type="range">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="password">password</label>
+                    </td>
+                    
+                    
+                    
+                    <td>
+                        <input type="password" id="password" placeholder="enter the password" required name="password">
+                    </td>
+                </tr>
+                <td>
+                    <label for="">email</label>
+                </td>
+                <td>
+                    <input type="email" placeholder="enter the email" required name="email">
+                </td>
+                <tr>
+                    <td>
+                        <label for="number">number</label>
+                    </td>
+                    <td>
+                        <input type="tel" minlength="0" maxlength="10" placeholder="enter the number" name="num" id="number">
+                    </td>
+                    <td>
+                        <label for="">gender</label>
+                    </td>
+                    <td>
+                        <input type="radio" name="gender" value="male">male
+                        <input type="radio" name="gender" value="female">female
+                        <input type="radio" name="gender" value="others">others
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <label for="">technologies</label>
+                    </td>
+                    <td>
+                        <input type="checkbox" name="technology" value="html">html
+                        <input type="checkbox" name="technology1" value="css">css
+                        <input type="checkbox" name="technology2" value="js">js
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="date">date of birth</label>
+                    </td>
+                    <td>
+                        <input type="datetime-local" id="date" name="date">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <button>login</button>
+                    </td>
+                    <td>
+                        <button type="reset">cancel</button>
+                    </td>
+                </tr>
+            </table>
+        </fieldset>
+    </form>
+   </center> 
+   <center>
+    <h1>drop down</h1>
+    <form action="">
+        <fieldset>
+            <legend>dropdown</legend>
+            <table>
+                <tr>
+                    <td>
+                        <label for="">sports</label>
+                    </td>
+                    <td>
+                        <select name="sports" id="" multiple>
+                            <option value="" disabled>cricket</option>
+                            <option value="">volleyball</option>
+                            <option value="">throwball</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="shoe">shoes</label>
+                    </td>
+                    <td>
+                        <input list="shoes" id="shoe" name="shoes">
+                        <datalist id="shoes">
+                            <option value="nike">nike</option>
+                            <option value="hrx">hrx</option>
+                            <option value="adidas">adidas</option>
+                            <option value="abibas">abibas</option>
+                        </datalist>
+                    </td>
+                </tr>
+            </table>
+        </fieldset>
+    </form>
+   </center>
+</body>
+</html>

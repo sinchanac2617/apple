@@ -1,0 +1,81 @@
+#back{
+    height: 40px;
+    width: 1800px;
+   
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;  
+    top: 15px;
+    right: 0px;
+    left: 0px;
+
+}
+#back>nav #f1{
+    
+    background-color: rgba(177, 173, 173, 0.212);
+    color: rgb(121, 119, 119);
+     display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding-right: 440px;
+    padding-left: 140px;
+    position: absolute;
+    top:15px;
+     width: 1800px;
+    height: 30px;
+}
+nav h1{
+       color: rgb(240, 14, 14);
+       background-color: whitesmoke;
+       position: fixed;
+       right: 400px;
+       left: 0%;
+      bottom: -40px;
+     
+       display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding-right: 590px;
+    padding-left: 0px;
+    height:80px;
+    width: 1500px;top: 100px;
+    
+}
+ nav{
+       position: absolute;
+       right: 400px;
+       left: 0%;
+       display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding-right: 590px;
+    padding-left: 120px;
+    height: 100px;
+    width: 1500px;
+    
+ }
+nav>#f2>h2{
+    position: absolute;
+    bottom: 350px;
+    padding: 50px 60px;
+    height: 100px;
+    top: 10px;
+    width: 80px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    
+} nav>h3{
+    position: absolute;
+    bottom: 350px;
+    padding: 50px 60px;
+    height: 100px;
+    width: 80px;
+}
+ #f3{
+    position: fixed;
+    top: 30px;
+    right: 10px;
+    left: 0px;
+} 

@@ -1,0 +1,14 @@
+.header-container {
+    background: #f7eeee00;
+    box-sizing: border-box;
+    height: 76px;
+    min-width: -moz-max-content;
+    min-width: max-content;
+    position: sticky;
+    top: 0;
+    width: 100%;
+    z-index: 100000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

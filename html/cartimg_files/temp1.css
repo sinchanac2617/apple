@@ -1,0 +1,60 @@
+
+body{
+    background-color: rgb(206, 13, 77);
+   height: 400px;
+   width: 1500px;
+   display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 0px;
+
+}
+h1{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+ 
+    text-align: center;
+    text-align: center;
+    font-size: 60px;
+
+}
+h5{
+    text-align: center;
+    text-align: center;
+    font-size: 30px;
+
+}
+h2{
+    text-align: center;
+    text-align: center;
+}
+
+#content{
+    height: 400px;
+    width: 100%;
+    background-color: rgb(223, 224, 222);
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#c2{
+    height: 350px;
+    width: 700px;
+    background-image: url("https://www.free-css.com/assets/files/free-css-templates/preview/page272/energy/assets/images/img-01.jpg");
+    background-repeat: no-repeat;
+    background-size: 300px 350px;
+}
+#sub
+{
+    height:300px;
+    width: 50%;
+background-color: rgba(248, 244, 244, 0);
+display: flex;
+justify-content: space-around;
+align-items: center;
+flex-wrap: wrap;
+
+
+}

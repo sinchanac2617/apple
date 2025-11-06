@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* descendant selector */
+        article div{
+            color: red;
+        }
+        /* child selector */
+        article>div{
+            color: blue;
+        }
+        /* adjacent selector */
+        article+div{
+            color: chartreuse;
+        }
+        /* general sibling selector */
+        article~div{
+            color: rgb(220, 150, 20);
+        }
+
+        aside{
+            height: 100px;
+            width: 100px;
+            background-color: black;
+        }
+    </style>
+</head>
+<body>
+    <!-- article>div{one}+div{two}+(section>div{three}+h1{four}) -->
+     <article>
+        <div>one</div>
+        <div>two</div>
+        <section>
+            <div>three</div>
+            <h1>four</h1>
+        </section>
+     </article>
+
+     <div>i am adjacent</div>
+     <div>i am also adjacent</div>
+     <aside>
+        for box
+     </aside>
+</body>
+</html>

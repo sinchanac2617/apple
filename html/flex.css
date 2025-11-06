@@ -1,0 +1,78 @@
+body{
+    background-color: black;
+}
+h1{
+    text-align: center;
+    text-align: center;
+    text-shadow: 5px 5px 5px white;
+}
+#flex-container{
+    height: 500px;
+    width: 80%;
+    background-color: white;
+    position: absolute;
+    left: 140px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    /* flex-wrap: wrap-reverse; */
+    /* whenever we have to use flex shrink we shd comment flex wrap */
+    /* column-gap:200px;
+    row-gap: 100px; */
+    gap: 100px 200px;
+}
+.items{
+    height: 100px;
+    width: 100px;
+    background-color: black;
+    border: 2px solid white;
+    color: white;
+
+/* there r 5 items 
+order
+grow
+basis
+shrink
+align-self */
+
+
+}
+/* in order to replace box1 in place of box 6 */
+#flex-items1{
+    order: 6;
+    /* flex grow is used to occupy the empty space */
+    flex-grow: 6;
+    /* align self r used to align individual item */
+    align-self: flex-end;
+    /* align-self: flex-start; */
+
+    /* align-content: is used when we r inspecting when we need it in the top
+    start
+    end and
+    center */
+}
+
+#flex-items2{
+    order: 5;
+    /* to increase the width we use flex basis */
+    flex-basis: 2;
+}
+#flex-items3{
+    order: 4;
+    /* flex shrink is used to shrink faster on the value when we inspect */
+    /* if w                               e use flex wrap we wont get any difference so we need to comment */
+    flex-shrink: 20;
+}
+#flex-items4{
+    order: 3;
+}
+
+#flex-items5{
+    order: 2;
+}
+
+
+#flex-items6{
+    order: 1;
+}

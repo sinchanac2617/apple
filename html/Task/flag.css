@@ -1,0 +1,21 @@
+#flag{
+    height:400px;
+    width: 500px;
+background-image: linear-gradient(orange 0%,orange 33.3%,white 33.3%, white 66.6%,green 66.6%);
+/* margin-top: 100px;
+margin-left: 500px; */
+margin: 100px 0px 0px 500px;
+
+}
+body{
+    background-color: black;
+}
+#chakra{
+height: 130px;
+width: 130px;
+background-image: repeating-conic-gradient(blue 0%,blue 2%,white 2%, white 4%);
+border-radius: 50%;
+position: relative;
+top: 136px;
+left: 180px;
+}

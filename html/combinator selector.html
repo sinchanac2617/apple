@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        /* descendant selector */
+        article div{
+            color: blueviolet;
+        }
+        /* child selector */
+        article>div{
+            color: aquamarine;
+        }
+        /* adjacent selector */
+        article+div{
+            color: brown;
+        }
+        /* general selector */
+        article~div{
+            color: rgb(29, 177, 10);
+        }
+        aside{
+            color: blue;
+            background-color: rgb(248, 13, 13);
+            height: 200px;
+            width: 350px;
+        }
+        section>h1{
+            color: rgb(107, 165, 136);
+            background-color: rgb(248, 13, 13);
+            height: 250px;
+            width: 350px;
+        }
+    </style>
+</head>
+<body>
+    <aside>
+hiiii!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+    </aside>
+    <!-- article>div{one}+div{two}(section{three}+h1{four}) -->
+    <div>i am adjacent</div>
+    <article><div class="3"</div>
+        <div>one</div>
+        <div>two</div>
+        <section>
+            <div>three</div>
+            <h1>four</h1>
+        </section>
+    </article>
+
+
+
+
+
+    <div>i am adjacent</div>
+    <div>im also adjacent</div>
+</body>
+</html>
